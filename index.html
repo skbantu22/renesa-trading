@@ -5,41 +5,46 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RENESA Trading Corporation — রেনেসাঁ ট্রেডিং কর্পোরেশন | গম, ভুষি, ভুট্টা, ফিড</title>
 <meta name="description" content="RENESA Trading Corporation — গম, ভুষি, ভুট্টা ও ফিডের আমদানিকারক, রপ্তানিকারক, পাইকারি বিক্রেতা ও সরবরাহকারী। All Kinds Of Importer, Exporter, Wholesaler, Supplier.">
+<link rel="icon" type="image/png" href="images/renesa-logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@400;500;600;700;800&family=Archivo:wght@600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,900&family=Noto+Sans+Bengali:wght@400;500;600;700;800&family=Noto+Serif+Bengali:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
   :root{
     --navy:#0e2a5c; --navy-dark:#0a1f45; --red:#c8102e; --green:#1e7a34;
     --wa:#25d366; --cream:#faf6ee; --gold:#e8a020; --ink:#1c2333; --muted:#5a6272;
     --line:#e6ddc9;
+    --font-display:"Fraunces","Noto Serif Bengali",serif;
   }
   *{box-sizing:border-box; margin:0; padding:0; border-radius:0 !important;}
   html{scroll-behavior:smooth;}
-  body{font-family:"Baloo Da 2",system-ui,sans-serif; color:var(--ink); background:var(--cream); line-height:1.7;}
+  body{font-family:"Noto Sans Bengali",system-ui,sans-serif; color:var(--ink); background:var(--cream); line-height:1.7;}
   img{max-width:100%; display:block;}
   a{text-decoration:none;}
-  .en{font-family:"Archivo","Baloo Da 2",sans-serif;}
+  .en{font-family:"Archivo","Noto Sans Bengali",sans-serif;}
   .wrap{max-width:1180px; margin:0 auto; padding:0 22px;}
 
   /* ---------- top bar ---------- */
   .topbar{background:var(--navy-dark); color:#dbe4f5; font-size:14px;}
   .topbar .wrap{display:flex; flex-wrap:wrap; gap:6px 28px; justify-content:space-between; padding-top:8px; padding-bottom:8px;}
   .topbar a{color:#fff; font-weight:600;}
-  .topbar span{white-space:nowrap;}
+  .topbar span{white-space:nowrap; display:inline-flex; align-items:center; gap:6px;}
+  .tb-ic{width:15px; height:15px; flex:0 0 auto; color:#ffd24d;}
 
   /* ---------- header ---------- */
   header{background:#fff; border-bottom:3px solid var(--red); position:sticky; top:0; z-index:50;}
   .head-in{display:flex; align-items:center; gap:16px; padding:12px 22px; max-width:1180px; margin:0 auto;}
-  .logo-mark{flex:0 0 auto; width:54px; height:54px;}
-  .brand h1{font-family:"Archivo",sans-serif; font-size:26px; font-weight:900; color:var(--navy); letter-spacing:.5px; line-height:1.1;}
+  .logo-mark{flex:0 0 auto; width:56px; height:56px; border-radius:50%; object-fit:cover; border:2px solid var(--navy); background:#fff; box-shadow:0 2px 8px rgba(14,42,92,.18);}
+  .brand h1{font-family:var(--font-display); font-size:27px; font-weight:800; color:var(--navy); letter-spacing:.2px; line-height:1.1;}
   .brand h1 b{color:var(--red);}
   .brand p{font-size:15px; color:var(--red); font-weight:700; line-height:1.3;}
   nav{margin-left:auto; display:flex; gap:4px; align-items:center;}
-  nav a{color:var(--navy); font-weight:700; font-size:16px; padding:8px 12px;}
+  nav a{color:var(--navy); font-weight:700; font-size:16px; padding:8px 12px; position:relative;}
   nav a:hover{color:var(--red);}
-  nav a.cta{background:var(--green); color:#fff; padding:9px 18px; margin-left:8px;}
-  nav a.cta:hover{background:#166329; color:#fff;}
+  nav a:not(.cta)::after{content:""; position:absolute; left:12px; right:12px; bottom:2px; height:2px; background:var(--gold); transform:scaleX(0); transform-origin:left; transition:transform .25s ease;}
+  nav a:not(.cta):hover::after{transform:scaleX(1);}
+  nav a.cta{background:var(--green); color:#fff; padding:9px 18px; margin-left:8px; transition:transform .2s ease, box-shadow .2s ease, background-color .2s ease;}
+  nav a.cta:hover{background:#166329; color:#fff; transform:translateY(-2px); box-shadow:0 8px 18px rgba(30,122,52,.35);}
   @media (max-width:820px){ nav{display:none;} .brand h1{font-size:21px;} }
 
   /* ---------- hero ---------- */
@@ -48,12 +53,14 @@
   .hero::after{content:""; position:absolute; inset:0; background:linear-gradient(90deg, rgba(10,31,69,.92) 0%, rgba(10,31,69,.72) 55%, rgba(10,31,69,.35) 100%);}
   .hero .wrap{position:relative; z-index:2; padding:84px 22px 90px;}
   .hero .kicker{display:inline-block; background:var(--red); color:#fff; font-weight:700; font-size:15px; padding:6px 14px; margin-bottom:18px;}
-  .hero h2{font-family:"Archivo",sans-serif; font-size:56px; font-weight:900; line-height:1.05; letter-spacing:.5px;}
+  .hero h2{font-family:var(--font-display); font-size:60px; font-weight:900; line-height:1.04; letter-spacing:0;}
   .hero h2 span{color:#ffd24d;}
   .hero h3{font-size:30px; font-weight:700; color:#ffe9e9; margin-top:8px;}
   .hero p.tag{font-size:19px; color:#e8eefc; margin-top:14px; max-width:640px;}
   .hero .btns{display:flex; flex-wrap:wrap; gap:14px; margin-top:30px;}
-  .btn{display:inline-block; font-weight:700; font-size:18px; padding:13px 28px; border:2px solid transparent;}
+  .btn{display:inline-flex; align-items:center; justify-content:center; gap:9px; font-weight:700; font-size:18px; padding:13px 28px; border:2px solid transparent; transition:transform .2s ease, box-shadow .2s ease, background-color .2s ease, color .2s ease;}
+  .btn svg{width:20px; height:20px; flex:0 0 auto;}
+  .btn:hover{transform:translateY(-2px); box-shadow:0 10px 22px rgba(0,0,0,.22);}
   .btn-wa{background:var(--wa); color:#062b16;}
   .btn-wa:hover{background:#1eb856;}
   .btn-call{background:transparent; color:#fff; border-color:#fff;}
@@ -65,12 +72,19 @@
   .hero .roles span{font-size:14px; color:#cfd9ef;}
   @media (max-width:820px){ .hero h2{font-size:36px;} .hero h3{font-size:23px;} .hero .wrap{padding:56px 22px 60px;} }
 
+  /* hero entrance */
+  .hero .kicker, .hero h2, .hero h3, .hero p.tag, .hero .btns, .hero .roles{animation:heroIn .7s cubic-bezier(.22,.61,.36,1) both;}
+  .hero h2{animation-delay:.08s;} .hero h3{animation-delay:.16s;} .hero p.tag{animation-delay:.24s;} .hero .btns{animation-delay:.32s;} .hero .roles{animation-delay:.42s;}
+  .hero img.bg{animation:heroZoom 16s ease-out both;}
+  @keyframes heroIn{from{opacity:0; transform:translateY(20px);} to{opacity:1; transform:translateY(0);}}
+  @keyframes heroZoom{from{transform:scale(1.08);} to{transform:scale(1);}}
+
   /* ---------- sections ---------- */
   section{padding:72px 0;}
   .sec-head{text-align:center; max-width:720px; margin:0 auto 44px;}
   .sec-head .eyebrow{display:inline-block; color:var(--red); font-weight:800; letter-spacing:2px; font-size:14px; text-transform:uppercase;}
-  .sec-head h2{font-size:36px; font-weight:800; color:var(--navy); line-height:1.25; margin-top:6px;}
-  .sec-head .rule{width:64px; height:4px; background:var(--red); margin:16px auto 0;}
+  .sec-head h2{font-family:var(--font-display); font-size:38px; font-weight:700; color:var(--navy); line-height:1.2; margin-top:6px; letter-spacing:.2px;}
+  .sec-head .rule{width:72px; height:4px; background:linear-gradient(90deg, var(--red), var(--gold)); margin:16px auto 0;}
   .sec-head p{color:var(--muted); font-size:17px; margin-top:14px;}
 
   /* ---------- products ---------- */
@@ -78,48 +92,63 @@
   .grid4{display:grid; grid-template-columns:repeat(4,1fr); gap:22px;}
   @media (max-width:1020px){ .grid4{grid-template-columns:repeat(2,1fr);} }
   @media (max-width:560px){ .grid4{grid-template-columns:1fr;} }
-  .card{background:#fff; border:1px solid var(--line); border-top:5px solid var(--red); display:flex; flex-direction:column; transition:transform .2s ease, box-shadow .2s ease;}
+  .card{background:#fff; border:1px solid var(--line); border-top:5px solid var(--red); display:flex; flex-direction:column; transition:transform .25s ease, box-shadow .25s ease; position:relative; overflow:hidden;}
   .card:nth-child(2){border-top-color:var(--navy);}
   .card:nth-child(3){border-top-color:var(--gold);}
   .card:nth-child(4){border-top-color:var(--green);}
-  .card:hover{transform:translateY(-4px); box-shadow:0 14px 30px rgba(14,42,92,.14);}
+  .card:hover{transform:translateY(-6px); box-shadow:0 20px 40px rgba(14,42,92,.18);}
   .card img{width:100%; height:200px; object-fit:cover;}
+  .card .pimg{transition:transform .6s cubic-bezier(.22,.61,.36,1);}
+  .card:hover .pimg{transform:scale(1.06);}
+  .cat-ic{position:absolute; top:12px; left:12px; z-index:2; width:42px; height:42px; background:#fff; color:var(--red); display:flex; align-items:center; justify-content:center; box-shadow:0 4px 14px rgba(0,0,0,.25);}
+  .cat-ic svg{width:24px; height:24px;}
+  .card:nth-child(2) .cat-ic{color:var(--navy);}
+  .card:nth-child(3) .cat-ic{color:#b97e0e;}
+  .card:nth-child(4) .cat-ic{color:var(--green);}
   .card .body{padding:20px 20px 22px; display:flex; flex-direction:column; flex:1;}
   .card h3{font-size:24px; font-weight:800; color:var(--navy); line-height:1.3;}
-  .card h3 small{display:block; font-family:"Archivo",sans-serif; font-size:13px; letter-spacing:2px; text-transform:uppercase; color:var(--red); margin-bottom:2px;}
+  .card h3 small{display:block; font-family:var(--font-display); font-size:14px; font-weight:700; letter-spacing:2.5px; text-transform:uppercase; color:var(--red); margin-bottom:2px;}
   .card p{color:var(--muted); font-size:16px; margin-top:10px; flex:1;}
   .card .uses{margin-top:14px; font-size:14px; color:var(--ink);}
   .card .uses b{color:var(--navy);}
-  .card a.order{display:inline-block; margin-top:18px; background:var(--navy); color:#fff; font-weight:700; text-align:center; padding:11px 14px; font-size:16px;}
-  .card a.order:hover{background:var(--red);}
+  .card a.order{display:inline-block; margin-top:18px; background:var(--navy); color:#fff; font-weight:700; text-align:center; padding:11px 14px; font-size:16px; transition:transform .2s ease, box-shadow .2s ease, background-color .2s ease;}
+  .card a.order:hover{background:var(--red); transform:translateY(-2px); box-shadow:0 8px 18px rgba(200,16,46,.3);}
 
   /* ---------- about ---------- */
   .about{background:var(--cream);}
   .about-grid{display:grid; grid-template-columns:1.15fr .85fr; gap:44px; align-items:start;}
   @media (max-width:860px){ .about-grid{grid-template-columns:1fr;} }
-  .about h2{font-size:32px; font-weight:800; color:var(--navy); line-height:1.3;}
+  .about h2{font-family:var(--font-display); font-size:34px; font-weight:700; color:var(--navy); line-height:1.25; letter-spacing:.2px;}
   .about p{color:#3d4457; font-size:17px; margin-top:16px;}
   .about p b{color:var(--navy);}
   .role-grid{display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:26px;}
-  .role{border:1px solid var(--line); background:#fff; padding:18px;}
-  .role .ic{font-size:26px; line-height:1;}
+  .role{border:1px solid var(--line); background:#fff; padding:18px; transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease;}
+  .role:hover{transform:translateY(-3px); border-color:var(--gold); box-shadow:0 12px 26px rgba(14,42,92,.1);}
+  .role .ic{color:var(--red); line-height:1; display:flex;}
+  .role .ic svg{width:30px; height:30px;}
   .role h4{font-family:"Archivo",sans-serif; font-size:16px; letter-spacing:1px; text-transform:uppercase; color:var(--navy); margin-top:8px;}
   .role p{font-size:15px; color:var(--muted); margin-top:4px;}
   .md-card{background:var(--navy); color:#fff; padding:28px; border-top:5px solid var(--red);}
   .md-card .label{font-size:13px; letter-spacing:2px; text-transform:uppercase; color:#9fb3dd; font-family:"Archivo",sans-serif;}
   .md-card h3{font-size:26px; font-weight:800; margin-top:8px; line-height:1.3;}
-  .md-card .name{font-family:"Archivo",sans-serif; font-size:21px; font-weight:800; color:#ffd24d; margin-top:18px;}
+  .md-card .name{font-family:var(--font-display); font-size:22px; font-weight:700; color:#ffd24d; margin-top:18px; letter-spacing:.3px;}
   .md-card .title{font-size:16px; color:#dbe4f5;}
   .md-card .phone{margin-top:18px; font-size:17px;}
   .md-card .phone a{color:#fff; font-weight:800; font-size:20px;}
-  .md-card a.wa-btn{display:inline-block; margin-top:18px; background:var(--wa); color:#062b16; font-weight:800; padding:12px 22px; font-size:16px;}
+  .md-card a.wa-btn{display:inline-flex; align-items:center; gap:8px; margin-top:18px; background:var(--wa); color:#062b16; font-weight:800; padding:12px 22px; font-size:16px; transition:transform .2s ease, box-shadow .2s ease, background-color .2s ease;}
+  .md-card a.wa-btn:hover{transform:translateY(-2px); box-shadow:0 8px 18px rgba(0,0,0,.3); background:#1eb856;}
+  .md-card a.wa-btn svg{width:18px; height:18px; flex:0 0 auto;}
+  .md-card .phone svg{width:17px; height:17px; vertical-align:-3px; margin-right:5px;}
 
   /* ---------- why ---------- */
   .why{background:#fff;}
   .grid4w{display:grid; grid-template-columns:repeat(4,1fr); gap:22px;}
   @media (max-width:1020px){ .grid4w{grid-template-columns:repeat(2,1fr);} }
   @media (max-width:560px){ .grid4w{grid-template-columns:1fr;} }
-  .why-item{text-align:center; padding:30px 20px 26px; border:1px solid var(--line); background:var(--cream);}
+  .why-item{text-align:center; padding:30px 20px 26px; border:1px solid var(--line); background:var(--cream); transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease;}
+  .why-item:hover{transform:translateY(-4px); border-color:var(--gold); box-shadow:0 14px 28px rgba(14,42,92,.1);}
+  .why-ic{width:52px; height:52px; margin:0 auto 4px; color:var(--red); display:flex; align-items:center; justify-content:center;}
+  .why-ic svg{width:32px; height:32px;}
   .why-item .num{font-family:"Archivo",sans-serif; font-size:15px; font-weight:800; color:var(--red); letter-spacing:2px;}
   .why-item h3{font-size:21px; font-weight:800; color:var(--navy); margin-top:10px;}
   .why-item p{color:var(--muted); font-size:16px; margin-top:8px;}
@@ -131,7 +160,10 @@
   .contact-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:18px;}
   @media (max-width:1020px){ .contact-grid{grid-template-columns:repeat(2,1fr);} }
   @media (max-width:560px){ .contact-grid{grid-template-columns:1fr;} }
-  .c-card{background:rgba(255,255,255,.07); border:1px solid rgba(255,255,255,.22); padding:24px 22px;}
+  .c-card{background:rgba(255,255,255,.07); border:1px solid rgba(255,255,255,.22); padding:24px 22px; transition:transform .25s ease, border-color .25s ease;}
+  .c-card:hover{transform:translateY(-3px); border-color:rgba(255,210,77,.65);}
+  .c-ic{width:42px; height:42px; color:#ffd24d; margin-bottom:12px; display:flex; align-items:center; justify-content:center;}
+  .c-ic svg{width:26px; height:26px;}
   .c-card .label{font-family:"Archivo",sans-serif; font-size:13px; letter-spacing:2px; text-transform:uppercase; color:#9fb3dd;}
   .c-card .val{font-size:20px; font-weight:800; margin-top:8px; line-height:1.4; word-break:break-word;}
   .c-card .val a{color:#fff;}
@@ -150,16 +182,17 @@
   footer .wrap{display:flex; flex-wrap:wrap; gap:10px 30px; justify-content:space-between; align-items:center;}
   footer b{color:#fff; font-family:"Archivo",sans-serif;}
   footer a{color:#ffd24d; font-weight:700;}
+  footer svg{width:15px; height:15px; vertical-align:-2px; margin-right:4px; color:#ffd24d;}
   .foot-note{text-align:center; color:#7d8aa8; font-size:13px; margin-top:14px;}
 
   /* ---------- interactive additions ---------- */
   .reveal{opacity:0; transform:translateY(22px); transition:opacity .6s ease, transform .6s ease;}
   .reveal.visible{opacity:1; transform:translateY(0);}
-  @media (prefers-reduced-motion: reduce){ .reveal{opacity:1; transform:none; transition:none;} html{scroll-behavior:auto;} }
+  @media (prefers-reduced-motion: reduce){ .reveal{opacity:1; transform:none; transition:none;} html{scroll-behavior:auto;} .hero .kicker, .hero h2, .hero h3, .hero p.tag, .hero .btns, .hero .roles, .hero img.bg{animation:none !important;} }
   @media (max-width:820px){ .reveal{opacity:1; transform:none;} }
 
   /* stats strip */
-  .stats{background:var(--navy); color:#fff; padding:44px 0;}
+  .stats{background:var(--navy); color:#fff; padding:44px 0; border-top:4px solid var(--gold);}
   .stats-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:18px; text-align:center;}
   @media (max-width:820px){ .stats-grid{grid-template-columns:repeat(2,1fr);} }
   .stat{border:1px solid rgba(255,255,255,.22); padding:22px 12px; background:rgba(255,255,255,.06);}
@@ -169,10 +202,10 @@
   /* filter bar */
   .filter-bar{display:flex; flex-wrap:wrap; gap:14px; align-items:center; justify-content:space-between; margin-bottom:26px;}
   .filter-tabs{display:flex; flex-wrap:wrap; gap:8px;}
-  .filter-tab{border:2px solid var(--navy); background:#fff; color:var(--navy); font-family:"Baloo Da 2",sans-serif; font-weight:700; font-size:16px; padding:8px 18px; cursor:pointer;}
+  .filter-tab{border:2px solid var(--navy); background:#fff; color:var(--navy); font-family:"Noto Sans Bengali",sans-serif; font-weight:700; font-size:16px; padding:8px 18px; cursor:pointer;}
   .filter-tab:hover{border-color:var(--red); color:var(--red);}
   .filter-tab.active{background:var(--navy); color:#fff;}
-  .filter-search{font-family:"Baloo Da 2",sans-serif; font-size:16px; padding:10px 14px; border:2px solid var(--line); min-width:220px; flex:1; max-width:320px; background:#fff; color:var(--ink);}
+  .filter-search{font-family:"Noto Sans Bengali",sans-serif; font-size:16px; padding:10px 40px 10px 14px; border:2px solid var(--line); min-width:220px; flex:1; max-width:320px; background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235a6272' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='M21 21l-4.3-4.3'/%3E%3C/svg%3E") no-repeat right 12px center / 18px 18px; color:var(--ink);}
   .filter-search:focus{outline:2px solid var(--red); outline-offset:0; border-color:var(--red);}
   .no-results{text-align:center; color:var(--muted); font-size:18px; padding:30px 0; border:1px dashed var(--line); background:var(--cream);}
 
@@ -181,20 +214,29 @@
   .qty-row{display:flex; align-items:center; gap:10px; margin-top:16px; flex-wrap:wrap;}
   .qty-label{font-weight:700; color:var(--navy); font-size:15px;}
   .qty{display:inline-flex; align-items:center; border:2px solid var(--navy);}
-  .qty-btn{width:38px; height:38px; border:0; background:var(--navy); color:#fff; font-size:20px; font-weight:800; cursor:pointer; line-height:1; font-family:"Baloo Da 2",sans-serif;}
+  .qty-btn{width:38px; height:38px; border:0; background:var(--navy); color:#fff; font-size:20px; font-weight:800; cursor:pointer; line-height:1; font-family:"Noto Sans Bengali",sans-serif;}
   .qty-btn:hover{background:var(--red);}
   .qty-val{min-width:58px; text-align:center; font-weight:800; font-size:17px; color:var(--navy);}
   .qty-unit{padding-right:10px; font-size:14px; color:var(--muted); font-weight:700;}
-  .add-inq{display:block; width:100%; margin-top:12px; background:var(--green); color:#fff; border:0; font-family:"Baloo Da 2",sans-serif; font-weight:800; font-size:16px; padding:12px 14px; cursor:pointer; text-align:center;}
-  .add-inq:hover{background:#166329;}
+  .add-inq{display:block; width:100%; margin-top:12px; background:var(--green); color:#fff; border:0; font-family:"Noto Sans Bengali",sans-serif; font-weight:800; font-size:16px; padding:12px 14px; cursor:pointer; text-align:center; transition:transform .2s ease, box-shadow .2s ease, background-color .2s ease;}
+  .add-inq:hover{background:#166329; transform:translateY(-2px); box-shadow:0 8px 18px rgba(30,122,52,.3);}
   .add-inq.added{background:var(--red);}
 
-  /* floating inquiry button */
-  .inq-fab{position:fixed; right:18px; bottom:18px; z-index:80; background:var(--green); color:#fff; border:0; font-family:"Baloo Da 2",sans-serif; font-weight:800; font-size:17px; padding:14px 20px; cursor:pointer; box-shadow:0 10px 26px rgba(0,0,0,.28); display:flex; align-items:center; gap:10px;}
-  .inq-fab:hover{background:#166329;}
-  .inq-fab.bump{animation:bump .35s ease;}
+  /* floating WhatsApp button */
+  .wa-fab{position:fixed; right:18px; bottom:18px; z-index:80; width:60px; height:60px; border-radius:50%; background:#25d366; color:#fff; display:flex; align-items:center; justify-content:center; box-shadow:0 10px 26px rgba(0,0,0,.28); transition:transform .2s ease, background-color .2s ease; text-decoration:none;}
+  .wa-fab:hover{background:#1fb857; transform:scale(1.06);}
+  .wa-fab svg{width:32px; height:32px; flex:0 0 auto;}
+
+  /* language toggle */
+  .lang-toggle{display:inline-flex; border:1.5px solid #d4a017; background:#fff; overflow:hidden; border-radius:999px;}
+  .lang-toggle button{border:0; background:transparent; color:#1e8a4a; font-family:"Noto Sans Bengali",sans-serif; font-weight:800; font-size:15px; padding:8px 14px; cursor:pointer; border-radius:999px;}
+  .lang-toggle button.active{background:#1e8a4a; color:#fff;}
+  /* header inquiry button (opens the inquiry drawer) */
+  .inq-nav-btn{display:inline-flex; align-items:center; gap:8px; background:#fff; color:var(--navy); border:2px solid var(--navy); font-family:"Noto Sans Bengali",sans-serif; font-weight:800; font-size:16px; padding:9px 16px; cursor:pointer; text-decoration:none; transition:background-color .2s ease, color .2s ease;}
+  .inq-nav-btn:hover{background:var(--navy); color:#fff;}
+  .inq-nav-btn.bump{animation:bump .35s ease;}
   @keyframes bump{0%{transform:scale(1);}40%{transform:scale(1.08);}100%{transform:scale(1);}}
-  .inq-count{background:#fff; color:var(--green); font-weight:900; min-width:28px; height:28px; display:inline-flex; align-items:center; justify-content:center; padding:0 6px;}
+  .inq-count{background:var(--red); color:#fff; font-weight:900; min-width:24px; height:24px; display:inline-flex; align-items:center; justify-content:center; padding:0 6px; font-size:14px;}
 
   /* inquiry drawer */
   .drawer-overlay{position:fixed; inset:0; background:rgba(10,31,69,.6); z-index:90; opacity:0; pointer-events:none; visibility:hidden; transition:opacity .25s ease, visibility 0s .25s;}
@@ -202,7 +244,8 @@
   .drawer{position:fixed; top:0; right:0; height:100%; width:min(430px,94vw); background:#fff; z-index:95; transform:translateX(105%); visibility:hidden; transition:transform .3s ease, visibility 0s .3s; display:flex; flex-direction:column; box-shadow:-12px 0 34px rgba(0,0,0,.25);}
   .drawer.open{transform:translateX(0); visibility:visible; transition:transform .3s ease, visibility 0s 0s;}
   .drawer-head{display:flex; align-items:center; justify-content:space-between; background:var(--navy); color:#fff; padding:16px 18px;}
-  .drawer-head h3{font-size:20px; font-weight:800;}
+  .drawer-head h3{font-size:20px; font-weight:800; display:flex; align-items:center; gap:9px;}
+  .drawer-head h3 svg{width:20px; height:20px; flex:0 0 auto;}
   .drawer-close{background:transparent; border:0; color:#fff; font-size:22px; cursor:pointer; padding:4px 8px;}
   .drawer-note{font-size:14px; color:var(--muted); padding:14px 18px 0; line-height:1.6;}
   .drawer-items{padding:12px 18px; overflow-y:auto; flex:1;}
@@ -214,14 +257,14 @@
   .drawer-item .qty{border-width:1px;}
   .drawer-item .qty-btn{width:32px; height:32px; font-size:18px;}
   .drawer-item .qty-val{min-width:48px; font-size:16px;}
-  .di-remove{margin-left:auto; background:transparent; border:0; color:var(--red); font-weight:800; cursor:pointer; font-size:14px; padding:6px; font-family:"Baloo Da 2",sans-serif;}
+  .di-remove{margin-left:auto; background:transparent; border:0; color:var(--red); font-weight:800; cursor:pointer; font-size:14px; padding:6px; font-family:"Noto Sans Bengali",sans-serif;}
   .drawer-empty{padding:20px 18px; color:var(--muted); font-size:16px; text-align:center;}
   .drawer-form{border-top:1px solid var(--line); padding:16px 18px 20px; background:#fff;}
   .drawer-form label{display:block; font-weight:700; color:var(--navy); font-size:15px; margin-bottom:10px;}
-  .drawer-form input{width:100%; margin-top:5px; font-family:"Baloo Da 2",sans-serif; font-size:16px; padding:11px 12px; border:2px solid var(--line); background:#fff; color:var(--ink);}
+  .drawer-form input{width:100%; margin-top:5px; font-family:"Noto Sans Bengali",sans-serif; font-size:16px; padding:11px 12px; border:2px solid var(--line); background:#fff; color:var(--ink);}
   .drawer-form input:focus{outline:2px solid var(--red); border-color:var(--red);}
   .drawer-send{width:100%; margin-top:6px;}
-  .drawer-clear{display:block; margin:12px auto 0; background:transparent; border:0; color:var(--muted); font-family:"Baloo Da 2",sans-serif; font-size:14px; cursor:pointer; text-decoration:underline;}
+  .drawer-clear{display:block; margin:12px auto 0; background:transparent; border:0; color:var(--muted); font-family:"Noto Sans Bengali",sans-serif; font-size:14px; cursor:pointer; text-decoration:underline;}
 
   /* lightbox */
   .lightbox{position:fixed; inset:0; z-index:110; background:rgba(10,31,69,.92); display:flex; align-items:center; justify-content:center; padding:24px; opacity:0; pointer-events:none; visibility:hidden; transition:opacity .25s ease, visibility 0s .25s;}
@@ -236,10 +279,11 @@
   .toast.show{transform:translate(-50%, 0); opacity:1;}
 
   /* bKash copy */
-  .copy-btn{margin-top:12px; background:#e2136e; color:#fff; border:0; font-family:"Baloo Da 2",sans-serif; font-weight:700; font-size:15px; padding:9px 16px; cursor:pointer;}
-  .copy-btn:hover{background:#b30f57;}
+  .copy-btn{margin-top:12px; background:#e2136e; color:#fff; border:0; font-family:"Noto Sans Bengali",sans-serif; font-weight:700; font-size:15px; padding:9px 16px; cursor:pointer; display:inline-flex; align-items:center; gap:7px; transition:transform .2s ease, background-color .2s ease;}
+  .copy-btn:hover{background:#b30f57; transform:translateY(-2px);}
+  .copy-btn svg{width:16px; height:16px; flex:0 0 auto;}
 
-  @media (max-width:560px){ .inq-fab{right:12px; bottom:12px; padding:12px 16px; font-size:16px;} }
+  @media (max-width:560px){ .wa-fab{right:12px; bottom:12px; width:56px; height:56px;} .wa-fab svg{width:28px; height:28px;} }
 </style>
 <noscript><style>.reveal{opacity:1 !important; transform:none !important;}</style></noscript>
 </head>
@@ -248,23 +292,16 @@
 <!-- ======= top bar ======= -->
 <div class="topbar">
   <div class="wrap">
-    <span>📞 <a href="tel:+8801811990039">01811 990039</a></span>
-    <span>✉️ <a href="mailto:samarabab79@gmail.com">samarabab79@gmail.com</a></span>
-    <span>📍 Sector # 06, Uttara, Dhaka, Bangladesh</span>
+    <span><svg class="tb-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <a href="tel:+8801811990039">01811 990039</a></span>
+    <span><svg class="tb-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6L22 7"/></svg> <a href="mailto:samarabab79@gmail.com">samarabab79@gmail.com</a></span>
+    <span><svg class="tb-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg> Sector # 06, Uttara, Dhaka, Bangladesh</span>
   </div>
 </div>
 
 <!-- ======= header ======= -->
 <header>
   <div class="head-in">
-    <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true">
-      <path d="M32 8 C36 18 36 26 32 34 C28 26 28 18 32 8Z" fill="#1e7a34"/>
-      <path d="M14 18 C22 22 27 28 29 36 C21 35 15 28 14 18Z" fill="#e8a020"/>
-      <path d="M50 18 C49 28 43 35 35 36 C37 28 42 22 50 18Z" fill="#2b7fd4"/>
-      <path d="M6 36 C14 36 22 39 27 44 C19 48 10 45 6 36Z" fill="#c8102e"/>
-      <path d="M58 36 C54 45 45 48 37 44 C42 39 50 36 58 36Z" fill="#d63384"/>
-      <path d="M32 38 C36 44 36 50 32 56 C28 50 28 44 32 38Z" fill="#0e2a5c"/>
-    </svg>
+    <img class="logo-mark" src="images/renesa-logo.png" alt="RENESA Trading Corporation logo">
     <div class="brand">
       <h1>RENESA <b>Trading Corporation</b></h1>
       <p>রেনেসাঁ ট্রেডিং কর্পোরেশন</p>
@@ -274,6 +311,8 @@
       <a href="#about">আমাদের সম্পর্কে</a>
       <a href="#why">কেন আমরা</a>
       <a href="#contact">যোগাযোগ</a>
+      <div class="lang-toggle" role="group" aria-label="Language / ভাষা"><button type="button" id="lang-bn" class="active">বাংলা</button><button type="button" id="lang-en">EN</button></div>
+      <button type="button" class="inq-nav-btn" id="inq-nav-btn" aria-label="জিজ্ঞাসার তালিকা দেখুন">জিজ্ঞাসা <span class="inq-count" id="inq-count">0</span></button>
       <a class="cta" href="https://wa.me/8801811990039?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE">WhatsApp করুন</a>
     </nav>
   </div>
@@ -288,8 +327,8 @@
     <h3>রেনেসাঁ ট্রেডিং কর্পোরেশন</h3>
     <p class="tag">All Kinds Of Importer, Exporter, Wholesaler, Supplier — গম, ভুষি, ভুট্টা ও ফিডের বিশ্বস্ত নাম। মানসম্মত পণ্য, পাইকারি দাম আর সময়মতো সরবরাহ।</p>
     <div class="btns">
-      <a class="btn btn-wa" href="https://wa.me/8801811990039?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%AA%E0%A6%A3%E0%A7%8D%E0%A6%AF%20%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A7%87%20%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87">💬 WhatsApp এ অর্ডার করুন</a>
-      <a class="btn btn-call" href="tel:+8801811990039">📞 01811 990039</a>
+      <a class="btn btn-wa" href="https://wa.me/8801811990039?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%AA%E0%A6%A3%E0%A7%8D%E0%A6%AF%20%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A7%87%20%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg> WhatsApp এ অর্ডার করুন</a>
+      <a class="btn btn-call" href="tel:+8801811990039"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 01811 990039</a>
     </div>
     <div class="roles">
       <div><b>IMPORTER</b><span>সরাসরি আমদানি</span></div>
@@ -333,6 +372,7 @@
     <div class="grid4 reveal">
       <article class="card" data-cat="wheat" data-name="গম" data-en="wheat">
         <img class="pimg" src="images/wheat-kernels.jpg" alt="গম" data-name="গম">
+        <span class="cat-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22V10"/><path d="M12 14c-2.6 0-4.6-2-4.6-4.6C10 9.4 12 11.4 12 14z"/><path d="M12 14c2.6 0 4.6-2 4.6-4.6C14 9.4 12 11.4 12 14z"/><path d="M12 10c0-3 1.6-5.2 4.2-5.2 0 3-1.6 5.2-4.2 5.2z"/><path d="M12 10c0-3-1.6-5.2-4.2-5.2 0 3 1.6 5.2 4.2 5.2z"/></svg></span>
         <div class="body">
           <h3><small>Wheat</small>গম</h3>
           <p>মানসম্মত পরিপক্ব গম — আটা, ময়দা, সুজি ও বেকারি পণ্য তৈরির প্রধান কাঁচামাল।</p>
@@ -351,6 +391,7 @@
       </article>
       <article class="card" data-cat="bran" data-name="ভুষি" data-en="bran">
         <img class="pimg" src="images/wheat-bran.jpg" alt="ভুষি" data-name="ভুষি">
+        <span class="cat-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16"/><path d="M6 12a6 6 0 0 0 12 0"/><path d="M9.5 20h5"/><path d="M12 18v2"/></svg></span>
         <div class="body">
           <h3><small>Bran</small>ভুষি</h3>
           <p>গমের খোসা থেকে তৈরি ফাইবার সমৃদ্ধ ভুষি — পশুখাদ্যের অপরিহার্য উপাদান।</p>
@@ -369,6 +410,7 @@
       </article>
       <article class="card" data-cat="maize" data-name="ভুট্টা" data-en="maize">
         <img class="pimg" src="images/maize-ear.jpg" alt="ভুট্টা" data-name="ভুট্টা">
+        <span class="cat-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c-2.6 0-4.2 2.6-4.2 6.2S9.4 16 12 16s4.2-3.2 4.2-6.8S14.6 3 12 3z"/><path d="M9.4 6.6h5.2M9.2 9.6h5.6M9.4 12.6h5.2"/><path d="M12 16v5"/><path d="M7.5 21c1.2-1.6 2.8-2.2 4.5-2.2s3.3.6 4.5 2.2"/></svg></span>
         <div class="body">
           <h3><small>Maize</small>ভুট্টা</h3>
           <p>সোনালি দানার পুষ্টিকর ভুট্টা — শক্তির ভালো উৎস, ফিড ও খাদ্য শিল্পের চাহিদা মেটায়।</p>
@@ -387,6 +429,7 @@
       </article>
       <article class="card" data-cat="feed" data-name="ফিড" data-en="feed">
         <img class="pimg" src="images/animal-feed.jpg" alt="ফিড" data-name="ফিড">
+        <span class="cat-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l-1.2 11a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 8z"/><path d="M9 8V6.5A2.5 2.5 0 0 1 11.5 4h1A2.5 2.5 0 0 1 15 6.5V8"/><path d="M9.5 13.5h5"/></svg></span>
         <div class="body">
           <h3><small>Animal Feed</small>ফিড</h3>
           <p>গবাদি পশু, হাঁস-মুরগি ও মাছের জন্য সুষম পুষ্টিকর মিশ্র ফিড — সুস্থ বৃদ্ধির নিশ্চয়তা।</p>
@@ -417,10 +460,10 @@
         <p><b>রেনেসাঁ ট্রেডিং কর্পোরেশন</b> গম, ভুষি, ভুট্টা ও ফিডের উৎপাদন, আমদানি, রপ্তানি ও পাইকারি সরবরাহে কাজ করছে। আমরা সরাসরি উৎস থেকে পণ্য সংগ্রহ করি, তাই মান ভালো আর দামও পাইকারি বাজারের মধ্যে সবচেয়ে প্রতিযোগিতামূলক।</p>
         <p>খাদ্য শিল্প, আটা মিল, ডেইরি খামার, পোল্ট্রি ফার্ম আর মাছ চাষি — দেশের নানা প্রান্তের ব্যবসায়ী ও খামারিরা নিয়মিত আমাদের কাছ থেকে পণ্য নিচ্ছেন। ছোট অর্ডার হোক বা বড় চালান — প্রতিটি সরবরাহে আমরা মান আর সময়ের ব্যাপারে আপস করি না।</p>
         <div class="role-grid">
-          <div class="role"><div class="ic">🚢</div><h4>Importer</h4><p>সরাসরি আমদানি — মান যাচাই করে সেরা উৎস থেকে পণ্য আনা হয়।</p></div>
-          <div class="role"><div class="ic">🌍</div><h4>Exporter</h4><p>রপ্তানি — দেশের মানসম্মত পণ্য বিদেশের বাজারে পৌঁছে দেওয়া।</p></div>
-          <div class="role"><div class="ic">📦</div><h4>Wholesaler</h4><p>পাইকারি বিক্রয় — খুচরা ও পাইকারি ক্রেতাদের জন্য সেরা দাম।</p></div>
-          <div class="role"><div class="ic">🤝</div><h4>Supplier</h4><p>সরবরাহকারী — নিয়মিত ও সময়মতো ডেলিভারির নিশ্চয়তা।</p></div>
+          <div class="role"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17h18l-2 4H5l-2-4z"/><path d="M7 17v-5h4v5"/><path d="M13 17v-3h4v3"/><path d="M12 9V5"/></svg></div><h4>Importer</h4><p>সরাসরি আমদানি — মান যাচাই করে সেরা উৎস থেকে পণ্য আনা হয়।</p></div>
+          <div class="role"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.5 2.5 3.5 5.5 3.5 9s-1 6.5-3.5 9c-2.5-2.5-3.5-5.5-3.5-9s1-6.5 3.5-9z"/></svg></div><h4>Exporter</h4><p>রপ্তানি — দেশের মানসম্মত পণ্য বিদেশের বাজারে পৌঁছে দেওয়া।</p></div>
+          <div class="role"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8l-9-5-9 5v8l9 5 9-5V8z"/><path d="M3 8l9 5 9-5"/><path d="M12 13v8"/></svg></div><h4>Wholesaler</h4><p>পাইকারি বিক্রয় — খুচরা ও পাইকারি ক্রেতাদের জন্য সেরা দাম।</p></div>
+          <div class="role"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 7h13v9H1z"/><path d="M14 10h4l3 3v3h-7"/><circle cx="5.5" cy="18.5" r="1.8"/><circle cx="17.5" cy="18.5" r="1.8"/></svg></div><h4>Supplier</h4><p>সরবরাহকারী — নিয়মিত ও সময়মতো ডেলিভারির নিশ্চয়তা।</p></div>
         </div>
       </div>
       <div class="md-card">
@@ -428,8 +471,8 @@
         <h3>ব্যবসার কথা সরাসরি<br>আমার সঙ্গে বলুন</h3>
         <div class="name">Samar Kumar Chakraboti</div>
         <div class="title">Managing Director, RENESA Trading Corporation</div>
-        <div class="phone">📞 <a href="tel:+8801811990039">01811 990039</a></div>
-        <a class="wa-btn" href="https://wa.me/8801811990039?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE">💬 WhatsApp এ মেসেজ করুন</a>
+        <div class="phone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <a href="tel:+8801811990039">01811 990039</a></div>
+        <a class="wa-btn" href="https://wa.me/8801811990039?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg> WhatsApp এ মেসেজ করুন</a>
       </div>
     </div>
   </div>
@@ -445,10 +488,10 @@
       <p>মান, দাম আর ডেলিভারি — তিনটিতেই আমাদের প্রতিশ্রুতি।</p>
     </div>
     <div class="grid4w reveal">
-      <div class="why-item"><div class="num">01</div><h3>মানসম্মত পণ্য</h3><p>প্রতিটি চালান যাচাই করে নেওয়া হয় — নোংরা, ভেজা বা নিম্নমানের পণ্য আমরা দিই না।</p></div>
-      <div class="why-item"><div class="num">02</div><h3>পাইকারি দাম</h3><p>সরাসরি উৎস থেকে সংগ্রহ, তাই মাঝখানের খরচ কম — দাম থাকে সবার চেয়ে প্রতিযোগিতামূলক।</p></div>
-      <div class="why-item"><div class="num">03</div><h3>সরাসরি আমদানি</h3><p>নিজেরাই আমদানি করি — মান আর সরবরাহের ওপর পুরো নিয়ন্ত্রণ আমাদের হাতে।</p></div>
-      <div class="why-item"><div class="num">04</div><h3>নির্ভরযোগ্য সরবরাহ</h3><p>সময়মতো ডেলিভারি আর নিয়মিত স্টক — আপনার ব্যবসা যেন কখনো না থামে।</p></div>
+      <div class="why-item"><div class="why-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3.5 8-7 9-3.5-1-7-4-7-9V6l7-3z"/><path d="m9 12 2 2 4-4"/></svg></div><div class="num">01</div><h3>মানসম্মত পণ্য</h3><p>প্রতিটি চালান যাচাই করে নেওয়া হয় — নোংরা, ভেজা বা নিম্নমানের পণ্য আমরা দিই না।</p></div>
+      <div class="why-item"><div class="why-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.4 12 22 2 12V2h10l8.6 8.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.4"/></svg></div><div class="num">02</div><h3>পাইকারি দাম</h3><p>সরাসরি উৎস থেকে সংগ্রহ, তাই মাঝখানের খরচ কম — দাম থাকে সবার চেয়ে প্রতিযোগিতামূলক।</p></div>
+      <div class="why-item"><div class="why-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17h18l-2 4H5l-2-4z"/><path d="M7 17v-5h4v5"/><path d="M13 17v-3h4v3"/><path d="M12 9V5"/></svg></div><div class="num">03</div><h3>সরাসরি আমদানি</h3><p>নিজেরাই আমদানি করি — মান আর সরবরাহের ওপর পুরো নিয়ন্ত্রণ আমাদের হাতে।</p></div>
+      <div class="why-item"><div class="why-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 7h13v9H1z"/><path d="M14 10h4l3 3v3h-7"/><circle cx="5.5" cy="18.5" r="1.8"/><circle cx="17.5" cy="18.5" r="1.8"/></svg></div><div class="num">04</div><h3>নির্ভরযোগ্য সরবরাহ</h3><p>সময়মতো ডেলিভারি আর নিয়মিত স্টক — আপনার ব্যবসা যেন কখনো না থামে।</p></div>
     </div>
   </div>
 </section>
@@ -464,25 +507,29 @@
     </div>
     <div class="contact-grid reveal">
       <div class="c-card">
+        <div class="c-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
         <div class="label">Phone / Call</div>
         <div class="val"><a href="tel:+8801811990039">01811 990039</a></div>
         <p>সকাল ৯টা — রাত ৯টা</p>
       </div>
       <div class="c-card">
+        <div class="c-ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></div>
         <div class="label">WhatsApp</div>
         <div class="val"><a href="https://wa.me/8801811990039">01811 990039</a></div>
         <p>অর্ডার ও দামের জন্য মেসেজ করুন</p>
       </div>
       <div class="c-card">
+        <div class="c-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6L22 7"/></svg></div>
         <div class="label">Email</div>
         <div class="val"><a href="mailto:samarabab79@gmail.com">samarabab79@gmail.com</a></div>
         <p>বড় অর্ডার ও রপ্তানি সংক্রান্ত</p>
       </div>
       <div class="c-card">
+        <div class="c-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="11" rx="1"/><circle cx="12" cy="12.5" r="2.6"/><path d="M5.5 10.2h.01M18.5 14.8h.01"/></svg></div>
         <div class="label">bKash (Payment)</div>
         <div class="val">01624-645385</div>
         <p>পেমেন্টের জন্য bKash নম্বর</p>
-        <button type="button" class="copy-btn" id="bkash-copy">📋 নম্বর কপি করুন</button>
+        <button type="button" class="copy-btn" id="bkash-copy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="1"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg> নম্বর কপি করুন</button>
       </div>
     </div>
     <div class="addr reveal">
@@ -496,7 +543,7 @@
       </div>
     </div>
     <div class="cta-row">
-      <a class="btn btn-wa" href="https://wa.me/8801811990039?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%AA%E0%A6%A3%E0%A7%8D%E0%A6%AF%20%E0%A6%95%E0%A6%BF%E0%A6%A8%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87">💬 এখনই WhatsApp করুন</a>
+      <a class="btn btn-wa" href="https://wa.me/8801811990039?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%AA%E0%A6%A3%E0%A7%8D%E0%A6%AF%20%E0%A6%95%E0%A6%BF%E0%A6%A8%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg> এখনই WhatsApp করুন</a>
     </div>
   </div>
 </section>
@@ -505,19 +552,19 @@
 <footer>
   <div class="wrap">
     <div><b>RENESA Trading Corporation</b> — রেনেসাঁ ট্রেডিং কর্পোরেশন<br>All Kinds Of Importer, Exporter, Wholesaler, Supplier</div>
-    <div>📞 <a href="tel:+8801811990039">01811 990039</a> &nbsp;•&nbsp; ✉️ <a href="mailto:samarabab79@gmail.com">samarabab79@gmail.com</a></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <a href="tel:+8801811990039">01811 990039</a> &nbsp;•&nbsp; <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6L22 7"/></svg> <a href="mailto:samarabab79@gmail.com">samarabab79@gmail.com</a></div>
   </div>
   <div class="foot-note">© 2026 RENESA Trading Corporation. All rights reserved.</div>
 </footer>
 
 <!-- ======= floating inquiry button ======= -->
-<button type="button" class="inq-fab" id="inq-fab" aria-label="জিজ্ঞাসার তালিকা দেখুন">📋 জিজ্ঞাসা <span class="inq-count" id="inq-count">0</span></button>
+<a class="wa-fab" href="https://wa.me/8801811990039?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE" target="_blank" rel="noreferrer" aria-label="WhatsApp এ মেসেজ করুন"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></a>
 
 <!-- ======= inquiry drawer ======= -->
 <div class="drawer-overlay" id="drawer-overlay"></div>
 <aside class="drawer" id="drawer" aria-label="জিজ্ঞাসার তালিকা">
   <div class="drawer-head">
-    <h3>📋 দাম জানার তালিকা</h3>
+    <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 6h12M8.5 12h12M8.5 18h12"/><circle cx="4" cy="6" r="1"/><circle cx="4" cy="12" r="1"/><circle cx="4" cy="18" r="1"/></svg> দাম জানার তালিকা</h3>
     <button type="button" class="drawer-close" id="drawer-close" aria-label="বন্ধ করুন">✕</button>
   </div>
   <p class="drawer-note">পাইকারি দাম জানতে পণ্য যোগ করুন — দাম WhatsApp এ জানিয়ে দেওয়া হবে। পরিমাণ কেজিতে; বস্তা হিসেবে নিতে চাইলে WhatsApp এ জানাবেন।</p>
@@ -526,7 +573,7 @@
   <div class="drawer-form" id="drawer-form">
     <label>আপনার নাম <input type="text" id="inq-name" placeholder="যেমন: রহিম উদ্দিন" autocomplete="name"></label>
     <label>মোবাইল নম্বর <input type="tel" id="inq-phone" placeholder="যেমন: 01XXXXXXXXX" autocomplete="tel"></label>
-    <button type="button" class="btn btn-wa drawer-send" id="inq-send">💬 WhatsApp এ পাঠান</button>
+    <button type="button" class="btn btn-wa drawer-send" id="inq-send"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg> WhatsApp এ পাঠান</button>
     <button type="button" class="drawer-clear" id="inq-clear">তালিকা খালি করুন</button>
   </div>
 </aside>
@@ -589,7 +636,7 @@
   });
 
   /* ---------- inquiry cart ---------- */
-  var fab = $('#inq-fab'), badge = $('#inq-count');
+  var fab = $('#inq-nav-btn'), badge = $('#inq-count');
   var drawer = $('#drawer'), overlay = $('#drawer-overlay');
   var itemsEl = $('#drawer-items'), emptyEl = $('#drawer-empty');
   function cartCount(){ return Object.keys(cart).length; }
@@ -605,7 +652,7 @@
     var html = Object.keys(cart).map(function(id){
       var p = PRODUCTS[id];
       return '<div class="drawer-item" data-id="' + id + '">' +
-        '<div class="di-top"><div><div class="di-name">' + p.bn + '</div><div class="di-en">' + p.en + '</div></div>' +
+        '<div class="di-top"><div><div class="di-name">' + (currentLang === 'en' ? p.en : p.bn) + '</div><div class="di-en">' + (currentLang === 'en' ? p.bn : p.en) + '</div></div>' +
         '<button type="button" class="di-remove" data-remove="' + id + '">মুছুন ✕</button></div>' +
         '<div class="di-controls"><div class="qty">' +
         '<button type="button" class="qty-btn" data-dact="dec" data-id="' + id + '" aria-label="কমান">−</button>' +
@@ -760,6 +807,130 @@
 
   renderCart();
 })();
+
+  /* ---------- BN / EN language toggle ---------- */
+  var I18N = {
+  "রেনেসাঁ ট্রেডিং কর্পোরেশন": "RENESA Trading Corporation",
+  "পণ্য": "Products",
+  "আমাদের সম্পর্কে": "About Us",
+  "কেন আমরা": "Why Us",
+  "যোগাযোগ": "Contact",
+  "জিজ্ঞাসা": "Inquiry",
+  "WhatsApp করুন": "WhatsApp Us",
+  "উৎপাদন • আমদানি • হোলসেল • সরবরাহ": "Production • Import • Wholesale • Supply",
+  "All Kinds Of Importer, Exporter, Wholesaler, Supplier — গম, ভুষি, ভুট্টা ও ফিডের বিশ্বস্ত নাম। মানসম্মত পণ্য, পাইকারি দাম আর সময়মতো সরবরাহ।": "All Kinds Of Importer, Exporter, Wholesaler, Supplier — the trusted name for wheat, bran, maize & feed. Quality products, wholesale prices, on-time delivery.",
+  "WhatsApp এ অর্ডার করুন": "Order on WhatsApp",
+  "সরাসরি আমদানি": "Direct Import",
+  "রপ্তানি": "Export",
+  "পাইকারি বিক্রয়": "Wholesale",
+  "সরবরাহকারী": "Supplier",
+  "পণ্যের ক্যাটাগরি": "Product Categories",
+  "সেবা — উৎপাদন, আমদানি, রপ্তানি, পাইকারি, সরবরাহ": "Services — Production, Import, Export, Wholesale, Supply",
+  "অফিস — গাজীপুর ও উত্তরা": "Offices — Gazipur & Uttara",
+  "ঘণ্টা": "Hours",
+  "প্রতিদিন সেবা (সকাল ৯টা – রাত ৯টা)": "Open daily (9 AM – 9 PM)",
+  "আমাদের পণ্য": "Our Products",
+  "গম, ভুষি, ভুট্টা ও ফিড": "Wheat, Bran, Maize & Feed",
+  "খাদ্য শিল্প, খামার আর পোল্ট্রি — সব খাতের জন্য মানসম্মত পণ্য পাইকারি দামে।": "Quality products at wholesale prices for the food industry, farms & poultry — every sector.",
+  "সবগুলো": "All",
+  "গম": "Wheat",
+  "ভুষি": "Bran",
+  "ভুট্টা": "Maize",
+  "ফিড": "Feed",
+  "কোনো পণ্য পাওয়া যায়নি — অন্য নাম দিয়ে খুঁজে দেখুন।": "No product found — try another name.",
+  "মানসম্মত পরিপক্ব গম — আটা, ময়দা, সুজি ও বেকারি পণ্য তৈরির প্রধান কাঁচামাল।": "Quality mature wheat — the main raw material for flour, maida, semolina & bakery products.",
+  "ব্যবহার:": "Use:",
+  "আটা মিল, বেকারি, খাদ্য শিল্প ও গবাদি পশুর খাদ্য।": "Flour mills, bakeries, food industry & livestock feed.",
+  "পরিমাণ:": "Quantity:",
+  "কেজি": "kg",
+  "＋ জিজ্ঞাসায় যোগ করুন": "+ Add to Inquiry",
+  "গমের দাম জানতে WhatsApp করুন →": "Ask wheat price on WhatsApp →",
+  "গমের খোসা থেকে তৈরি ফাইবার সমৃদ্ধ ভুষি — পশুখাদ্যের অপরিহার্য উপাদান।": "Fibre-rich bran made from wheat husk — an essential animal-feed ingredient.",
+  "গরু, ছাগল, হাঁস-মুরগি ও মাছের খাদ্য তৈরিতে।": "For cattle, goat, poultry & fish feed.",
+  "ভুষির দাম জানতে WhatsApp করুন →": "Ask bran price on WhatsApp →",
+  "সোনালি দানার পুষ্টিকর ভুট্টা — শক্তির ভালো উৎস, ফিড ও খাদ্য শিল্পের চাহিদা মেটায়।": "Nutritious golden maize — a great energy source, meeting feed & food-industry demand.",
+  "পোল্ট্রি ও মাছের ফিড, ভুট্টার আটা, খাদ্য শিল্প।": "Poultry & fish feed, maize flour, food industry.",
+  "ভুট্টার দাম জানতে WhatsApp করুন →": "Ask maize price on WhatsApp →",
+  "গবাদি পশু, হাঁস-মুরগি ও মাছের জন্য সুষম পুষ্টিকর মিশ্র ফিড — সুস্থ বৃদ্ধির নিশ্চয়তা।": "Balanced, nutritious mixed feed for livestock, poultry & fish — for healthy growth.",
+  "ডেইরি খামার, পোল্ট্রি ফার্ম ও মাছ চাষে।": "For dairy farms, poultry farms & fish farming.",
+  "ফিডের দাম জানতে WhatsApp করুন →": "Ask feed price on WhatsApp →",
+  "আমদানি থেকে সরবরাহ —": "From import to delivery —",
+  "এক ঠিকানায় সব সেবা": "All services under one roof",
+  "গম, ভুষি, ভুট্টা ও ফিডের উৎপাদন, আমদানি, রপ্তানি ও পাইকারি সরবরাহে কাজ করছে। আমরা সরাসরি উৎস থেকে পণ্য সংগ্রহ করি, তাই মান ভালো আর দামও পাইকারি বাজারের মধ্যে সবচেয়ে প্রতিযোগিতামূলক।": "We work in the production, import, export & wholesale supply of wheat, bran, maize & feed. We source directly, so quality is high and prices are the most competitive in the wholesale market.",
+  "খাদ্য শিল্প, আটা মিল, ডেইরি খামার, পোল্ট্রি ফার্ম আর মাছ চাষি — দেশের নানা প্রান্তের ব্যবসায়ী ও খামারিরা নিয়মিত আমাদের কাছ থেকে পণ্য নিচ্ছেন। ছোট অর্ডার হোক বা বড় চালান — প্রতিটি সরবরাহে আমরা মান আর সময়ের ব্যাপারে আপস করি না।": "Food industry, flour mills, dairy farms, poultry farms & fish farmers — traders and farmers across the country buy from us regularly. Small order or large shipment — we never compromise on quality or timing.",
+  "সরাসরি আমদানি — মান যাচাই করে সেরা উৎস থেকে পণ্য আনা হয়।": "Direct import — products sourced from the best origins after quality checks.",
+  "রপ্তানি — দেশের মানসম্মত পণ্য বিদেশের বাজারে পৌঁছে দেওয়া।": "Export — delivering the country’s quality products to foreign markets.",
+  "পাইকারি বিক্রয় — খুচরা ও পাইকারি ক্রেতাদের জন্য সেরা দাম।": "Wholesale — the best price for retail & wholesale buyers.",
+  "সরবরাহকারী — নিয়মিত ও সময়মতো ডেলিভারির নিশ্চয়তা।": "Supplier — regular, on-time delivery guaranteed.",
+  "ব্যবসার কথা সরাসরি": "Talk business directly",
+  "আমার সঙ্গে বলুন": "with me",
+  "WhatsApp এ মেসেজ করুন": "Message on WhatsApp",
+  "কেন RENESA-কে বেছে নেবেন": "Why choose RENESA",
+  "মান, দাম আর ডেলিভারি — তিনটিতেই আমাদের প্রতিশ্রুতি।": "Quality, price & delivery — our promise on all three.",
+  "মানসম্মত পণ্য": "Quality products",
+  "প্রতিটি চালান যাচাই করে নেওয়া হয় — নোংরা, ভেজা বা নিম্নমানের পণ্য আমরা দিই না।": "Every shipment is checked — we never supply dirty, damp or low-grade products.",
+  "পাইকারি দাম": "Wholesale price",
+  "সরাসরি উৎস থেকে সংগ্রহ, তাই মাঝখানের খরচ কম — দাম থাকে সবার চেয়ে প্রতিযোগিতামূলক।": "Sourced directly, so middleman costs are low — prices stay the most competitive.",
+  "নিজেরাই আমদানি করি — মান আর সরবরাহের ওপর পুরো নিয়ন্ত্রণ আমাদের হাতে।": "We import ourselves — full control over quality & supply.",
+  "নির্ভরযোগ্য সরবরাহ": "Reliable supply",
+  "সময়মতো ডেলিভারি আর নিয়মিত স্টক — আপনার ব্যবসা যেন কখনো না থামে।": "On-time delivery & regular stock — so your business never stops.",
+  "অর্ডার করুন বা দাম জানুন": "Order or ask the price",
+  "ফোন করুন, WhatsApp এ মেসেজ করুন, বা সরাসরি অফিসে চলে আসুন।": "Call, message on WhatsApp, or visit our office directly.",
+  "সকাল ৯টা — রাত ৯টা": "9 AM — 9 PM",
+  "অর্ডার ও দামের জন্য মেসেজ করুন": "Message for orders & prices",
+  "বড় অর্ডার ও রপ্তানি সংক্রান্ত": "For large orders & export",
+  "পেমেন্টের জন্য bKash নম্বর": "bKash number for payment",
+  "নম্বর কপি করুন": "Copy number",
+  "এখনই WhatsApp করুন": "WhatsApp us now",
+  "— রেনেসাঁ ট্রেডিং কর্পোরেশন": "— RENESA Trading Corporation",
+  "দাম জানার তালিকা": "Price inquiry list",
+  "পাইকারি দাম জানতে পণ্য যোগ করুন — দাম WhatsApp এ জানিয়ে দেওয়া হবে। পরিমাণ কেজিতে; বস্তা হিসেবে নিতে চাইলে WhatsApp এ জানাবেন।": "Add products to ask their wholesale price — the price will be shared on WhatsApp. Quantity is in kg; to order by sack, mention it on WhatsApp.",
+  "এখনো কোনো পণ্য যোগ করা হয়নি। পণ্যের কার্ড থেকে “জিজ্ঞাসায় যোগ করুন” চাপুন।": "No product added yet. Tap “Add to Inquiry” on a product card.",
+  "আপনার নাম": "Your name",
+  "মোবাইল নম্বর": "Mobile number",
+  "WhatsApp এ পাঠান": "Send on WhatsApp",
+  "তালিকা খালি করুন": "Clear list",
+  "৪": "4",
+  "৫": "5",
+  "২": "2",
+  "১২": "12",
+};
+  var I18N_PH = {
+  "পণ্য খুঁজুন... (যেমন: গম, ভুট্টা)": "Search products... (e.g. wheat, maize)",
+  "যেমন: রহিম উদ্দিন": "e.g. Rahim Uddin",
+  "যেমন: 01XXXXXXXXX": "e.g. 01XXXXXXXXX",
+  "পণ্য খুঁজুন": "Search products",
+};
+  var currentLang = 'bn';
+  function trText(s){ return currentLang === 'en' && I18N[s] ? I18N[s] : s; }
+  function applyLang(lang){
+    currentLang = lang;
+    document.documentElement.lang = lang === 'en' ? 'en' : 'bn';
+    var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, { acceptNode: function(n){ var el = n.parentElement; while (el){ if (el.id === 'drawer') return NodeFilter.FILTER_REJECT; el = el.parentElement; } return NodeFilter.FILTER_ACCEPT; } });
+    var nodes = [];
+    while (walker.nextNode()) nodes.push(walker.currentNode);
+    nodes.forEach(function(n){
+      var v = n.nodeValue;
+      if (!v || !v.trim()) return;
+      if (lang === 'en'){
+        if (I18N[v]) n.nodeValue = I18N[v];
+      } else {
+        for (var k in I18N){ if (I18N[k] === v){ n.nodeValue = k; break; } }
+      }
+    });
+    document.querySelectorAll('input[placeholder]').forEach(function(el){
+      var p = el.getAttribute('placeholder');
+      if (lang === 'en'){ if (I18N_PH[p]) el.setAttribute('placeholder', I18N_PH[p]); }
+      else { for (var k in I18N_PH){ if (I18N_PH[k] === p){ el.setAttribute('placeholder', k); break; } } }
+    });
+    var b = document.getElementById('lang-bn'), e = document.getElementById('lang-en');
+    if (b && e){ b.classList.toggle('active', lang === 'bn'); e.classList.toggle('active', lang === 'en'); }
+    try { localStorage.setItem('renesa-lang', lang); } catch(err){}
+    if (typeof renderCart === 'function') renderCart();
+  }
+  document.getElementById('lang-bn').addEventListener('click', function(){ applyLang('bn'); });
+  document.getElementById('lang-en').addEventListener('click', function(){ applyLang('en'); });
+  try { var savedLang = localStorage.getItem('renesa-lang'); if (savedLang === 'en') applyLang('en'); } catch(err){}
 </script>
 
 </body>
